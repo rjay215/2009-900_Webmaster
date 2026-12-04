@@ -29,7 +29,7 @@ nav a:hover
   text-decoration: underline;
 }
 
-lesson-path {
+.lesson-path {
   position: relative;
   display: flex;
   flex-direction: column;
