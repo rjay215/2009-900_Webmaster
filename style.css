@@ -139,7 +139,21 @@ details.lesson-node[open] summary {
   transition: width 0.3s ease;
 }
 
-/* Stack cleanly on small screens */
+lesson-node summary {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.badge-circle {
+  flex-shrink: 0;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  border: 2px solid #999999;
+  background: transparent;
+}
+
 @media (max-width: 520px) {
   .lesson-node:nth-child(odd),
   .lesson-node:nth-child(even) {
