@@ -139,18 +139,19 @@ details.lesson-node[open] summary {
   transition: width 0.3s ease;
 }
 
-lesson-node summary {
-  display: flex;
-  align-items: center;
-  gap: 10px;
+.badge-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(72px, 1fr));
+  gap: 24px;
+  justify-items: center;
+  margin-top: 28px;
 }
 
-.badge-circle {
-  flex-shrink: 0;
-  width: 18px;
-  height: 18px;
+.empty-circle {
+  width: 72px;
+  height: 72px;
   border-radius: 50%;
-  border: 2px solid #999999;
+  border: 2px solid #cccccc;
   background: transparent;
 }
 
