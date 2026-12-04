@@ -39,7 +39,7 @@ lesson-path {
   padding: 8px 0;
 }
 
-/* Subtle vertical track behind the lesson nodes */
+
 .lesson-path::before {
   content: "";
   position: absolute;
@@ -79,7 +79,7 @@ lesson-path {
   transform: translateY(4px);
 }
 
-/* Gentle zig-zag left/right along the path */
+
 .lesson-node:nth-child(odd) {
   margin-right: 56px;
 }
@@ -88,7 +88,7 @@ lesson-path {
   margin-left: 56px;
 }
 
-/* Styling for expandable <details> nodes */
+
 details.lesson-node summary {
   list-style: none;
   outline: none;
