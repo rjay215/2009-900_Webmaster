@@ -1,0 +1,30 @@
+body 
+{
+  font-family: sans-serif;
+  max-width: 800px;
+  margin: 40px auto;
+  padding: 0 16px;
+  background: #ffffff;
+  color: #111111;
+  line-height: 1.6;
+}
+
+nav 
+{
+  display: flex;
+  gap: 16px;
+  border-bottom: 1px solid #cccccc;
+  padding-bottom: 10px;
+  margin-bottom: 24px;
+}
+
+nav a 
+{
+  text-decoration: none;
+  color: #333333;
+}
+
+nav a:hover 
+{
+  text-decoration: underline;
+}
